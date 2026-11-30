@@ -21,10 +21,14 @@ exp1_boolean_min.vcd	VCD waveform dump generated during simulation
 
 ## Verilog Program
 
+<img width="1048" height="298" alt="Screenshot 2026-11-20 104111" src="https://github.com/user-attachments/assets/0eb28124-4dea-49f0-808c-29d3cb3d004e" />
+
 
 
 ## TestBench Program
 
+
+<img width="1912" height="971" alt="Screenshot 2026-11-20 104218" src="https://github.com/user-attachments/assets/d40c81a6-2b90-4585-aa5a-5e2c5f6ffee0" />
 
 
 
@@ -84,6 +88,8 @@ was minimized to F=B'D'+BD.
 and successfully implemented using Verilog HDL.
 
 ## OUTPUT
+
+<img width="1852" height="759" alt="Screenshot 2026-11-20 101310" src="https://github.com/user-attachments/assets/82012cab-5001-4077-8a99-ba7ad2e243a6" />
 
 
 
